@@ -38,3 +38,10 @@ out/
 
 ### Kotlin ###
 .kotlin
+
+### Local machine-specific ###
+gradle.properties
+
+### Frontend ###
+frontend/node_modules/
+/src/main/resources/static/
